@@ -1,4 +1,4 @@
-We use MinIO to storage all the uploaded app packages.
+We use MinIO to storage all the uploaded app packages. There is a cronjob that cleans older packages, it's running on a daily base and removes packages older than 7 days.
 
 ## MinIO connection issue
 Double check if the MinIO credential is correct from signing agent.
