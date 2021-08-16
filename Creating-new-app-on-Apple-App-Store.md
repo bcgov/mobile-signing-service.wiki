@@ -16,3 +16,9 @@
   - pick the correct App ID and certificate
   - OPTIONAL: once generated, download the profile and install on signing agent
 - Create app on App Store:
+  - go to `App Store Connect` and create a new app with the correct bundle ID
+  - assign the team with corresponding access to the app
+- MSS signing access:
+  - have the team login to https://mss.developer.gov.bc.ca/
+  - go to SSO and update the user access
+And there you go, should be all set!
