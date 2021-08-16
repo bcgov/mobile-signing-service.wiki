@@ -1,6 +1,8 @@
 ## Creating new app on Google Play Console
+TBD
 
 ## Setting up signing service
+TBD
 
 ### Configuring local environment for debugging
 
