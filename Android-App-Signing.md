@@ -1,5 +1,6 @@
-### Requirements:
+### configuring local environment for debugging
 
+Requirements:
 - install Java Runtime
 - install Android SDK
 - unlock `cicd` keychain and make sure you can find them with:
