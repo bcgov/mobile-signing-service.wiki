@@ -1,4 +1,8 @@
-### configuring local environment for debugging
+## Creating new app on Google Play Console
+
+## Setting up signing service
+
+### Configuring local environment for debugging
 
 Requirements:
 - install Java Runtime
