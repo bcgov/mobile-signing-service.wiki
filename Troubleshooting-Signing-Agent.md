@@ -18,7 +18,7 @@ Here are some comment issues and how to fix them:
 1. ssh to machine as admin account
 1. `sudo networksetup -setdnsservers Ethernet 142.34.132.200 142.34.132.202`
 
-### Temporary Issue
+### Temporary Issue:
 
 Currently the agent does not seem to be able to access the keychain with the Apple credentials for updating the provisioning profile. As a work-around the agent is manually being started:
 
@@ -32,3 +32,20 @@ The automatic start of the agent can be resumed with:
 
 Once implemented it will start on reboot. This file ^ exits in the repo for viewing as needed.
 
+### Debug Android Signing Issue:
+Configuring local environment for debugging
+
+Requirements:
+- install Java Runtime
+- install Android SDK
+- unlock `cicd` keychain and make sure you can find them with:
+```
+security find-generic-password -w -s keyAlias -a <key_account>
+security find-generic-password -w -s keyPassword -a <key_account>
+security find-generic-password -w -s keyStorePath -a <key_account>
+```
+  > note: 
+  > 1. if cicd keychain does not have the apk keys, install them first
+  > 1. if the apk-jks does not exist in the specific path, make sure to import them first
+- test signing with an old apk
+- test signing with a new apk (to verify new key generation works too)
