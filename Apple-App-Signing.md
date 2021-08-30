@@ -1,4 +1,4 @@
-## 1. Onboarding a New iOS App onto Apple
+## Onboarding a New iOS App onto Apple
 
 - discuss with Application team on the new app and collect the following info:
   - App name and description
