@@ -10,7 +10,7 @@ Console Admin's responsibility:
 
 App team's responsibility:
 - App release manager should create the upload key, keep the `keystore and key` somewhere safe and share with a backup person
-- Sign the app package with the upload key (for teams using react native, see steps here: <link_to_be_added>)
+- Sign the app package with the upload key (for teams using react native, see steps here: https://docs.developer.gov.bc.ca/s/c4mifrtl1fal3c5rdpng/mobile-development)
 - create a new internal release, upload app and verify info correctly filled
 - once this is done, signing information (both upload and signing key) will be available on the `App Integrity` page
 
