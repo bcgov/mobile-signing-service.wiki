@@ -1,4 +1,4 @@
-## Creating new app on Google Play Console
+## New App
 > please note that starting from August 2021, all new apps should be in `.aab` format instead of `.apk`. Considering that Google is providing a solid signing service for releases, there is no need for us to manage keys and to keep the signing and upload key identical. So we decided to hand over the upload key to app teams to manage. Should there be any team changes or compromised secret, app team should rotate the upload key asap!
 
 ## Setup Google Play for New App Release
@@ -15,8 +15,8 @@ App team's responsibility:
 - once this is done, signing information (both upload and signing key) will be available on the `App Integrity` page
 
 
-## MSS usage
-> we will start the process of migrating existing app teams from .apk to .aab, and encourage teams to leverage Google Signing Service. For now, most teams are still with MSS.
+## Existing App
+> we will start the process of migrating existing app teams from .apk to .aab, and encourage teams to leverage Google Signing Service. For now, most teams are still with MSS at https://mss.developer.gov.bc.ca/. Follow the instruction to continue signing your `.apk` package.
 
 ### Configuring local environment for debugging
 
