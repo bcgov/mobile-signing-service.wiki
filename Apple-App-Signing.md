@@ -22,6 +22,9 @@
 - MSS signing access:
   - have the team login to https://mss.developer.gov.bc.ca/
   - go to SSO and update the user access
+- Developer team access:
+  - production owner should be the `app manager`, who can further manage team access later on
+  - team members should be `developer` so as to make the bcgov team available on xcode when build app 
 And there you go, should be all set!
 
 ## Updating iOS provisioning profile
