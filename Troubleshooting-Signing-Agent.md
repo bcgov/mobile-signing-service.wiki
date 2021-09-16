@@ -14,23 +14,10 @@ Here are some comment issues and how to fix them:
 1. unlock keychain if needed
 > May also need to run a manual build via SSH to trigger the password unlock workflow in the UI. `xcodebuild           -allowProvisioningUpdates           -exportArchive           -archivePath "<path_to_app>.xcarchive"           -exportPath "<export_path_to_app>"            -exportOptionsPlist "<path_to_plist>/options.plist"`
 
-### Configure DNS:
-1. ssh to machine as admin account
-1. `sudo networksetup -setdnsservers Ethernet 142.34.132.200 142.34.132.202`
-
-### Temporary Issue:
-
-Currently the agent does not seem to be able to access the keychain with the Apple credentials for updating the provisioning profile. As a work-around the agent is manually being started:
-
-1. Stop the launch daemon:
-`sudo launchctl unload /Library/LaunchDaemons/ca.bc.gov.developer.signing-agent.plist`
-2. Manually run the agent:
-`npm run build && npm start`
-
-The automatic start of the agent can be resumed with:
-`sudo launchctl load -w /Library/LaunchDaemons/ca.bc.gov.developer.signing-agent.plist`
-
-Once implemented it will start on reboot. This file ^ exits in the repo for viewing as needed.
+### iOS provisioning profile issue:
+1. go to the profile path and delete all of the existing ones (UUID will stay the same for the same profile)
+1. open xcode and select the correct organization, download all profiles
+1. verify profiles are installed at the path all good
 
 ### Debug Android Signing Issue:
 Configuring local environment for debugging
@@ -49,3 +36,23 @@ security find-generic-password -w -s keyStorePath -a <key_account>
   > 1. if the apk-jks does not exist in the specific path, make sure to import them first
 - test signing with an old apk
 - test signing with a new apk (to verify new key generation works too)
+
+
+### Configure DNS:
+1. ssh to machine as admin account
+1. `sudo networksetup -setdnsservers Ethernet 142.34.132.200 142.34.132.202`
+
+
+### Temporary Issue:
+
+Currently the agent does not seem to be able to access the keychain with the Apple credentials for updating the provisioning profile. As a work-around the agent is manually being started:
+
+1. Stop the launch daemon:
+`sudo launchctl unload /Library/LaunchDaemons/ca.bc.gov.developer.signing-agent.plist`
+2. Manually run the agent:
+`npm run build && npm start`
+
+The automatic start of the agent can be resumed with:
+`sudo launchctl load -w /Library/LaunchDaemons/ca.bc.gov.developer.signing-agent.plist`
+
+Once implemented it will start on reboot. This file ^ exits in the repo for viewing as needed.
