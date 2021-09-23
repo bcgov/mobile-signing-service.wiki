@@ -21,7 +21,7 @@
   - assign the team with corresponding access to the app
 - MSS signing access:
   - have the team login to https://mss.developer.gov.bc.ca/
-  - go to SSO and update the user access
+  - go to SSO and update the user access by assigning to the user group
 - Developer team access:
   - production owner should be the `app manager`, who can further manage team access later on
   - team members should be `developer` so as to make the bcgov team available on xcode when build app 
