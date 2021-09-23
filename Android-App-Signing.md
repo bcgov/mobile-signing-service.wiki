@@ -5,7 +5,9 @@
 
 Console Admin's responsibility:
 - create a new app in Google Play Console
-- gather Google account for app product owner(s) (at least one of them should be a gov employee)
+- gather Google account for team members:
+  - at least one of them should be a gov employee
+  - contractor membership set to expire at March 31 next year
 - create the access group for the app: Admin/Release
 - assign the users to the corresponding groups
 
