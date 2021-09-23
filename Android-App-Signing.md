@@ -6,7 +6,8 @@
 Console Admin's responsibility:
 - create a new app in Google Play Console
 - gather Google account for app product owner(s) (at least one of them should be a gov employee)
-- assign product owner(s) to be the `App release manager` for the app
+- create the access group for the app: Admin/Release
+- assign the users to the corresponding groups
 
 App team's responsibility:
 - App release manager should create the upload key, keep the `keystore and key` somewhere safe and share with a backup person
