@@ -16,8 +16,10 @@ Here are some comment issues and how to fix them:
 
 ### iOS provisioning profile issue:
 1. go to the profile path and delete all of the existing ones (UUID will stay the same for the same profile)
-1. open xcode and select the correct organization, download all profiles
+1. open xcode -> preference -> accounts -> select the correct organization -> download all profiles
 1. verify profiles are installed at the path all good
+1. run `xcodebuild           -allowProvisioningUpdates           -exportArchive           -archivePath "<path_to_app>.xcarchive"           -exportPath "signed/app"            -exportOptionsPlist "<path_to_plist>/options.plist"` to verify app signing works
+1. if getting `Team "xxx" does not have permission to create "iOS App Store" provisioning profiles.`, click open the app at `<path_to_app>.xcarchive` and manually distribute the app (use enterprise distribution for testing)
 
 ### Debug Android Signing Issue:
 Configuring local environment for debugging
