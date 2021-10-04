@@ -21,6 +21,13 @@ Here are some comment issues and how to fix them:
 1. run `xcodebuild           -allowProvisioningUpdates           -exportArchive           -archivePath "<path_to_app>.xcarchive"           -exportPath "signed/app"            -exportOptionsPlist "<path_to_plist>/options.plist"` to verify app signing works
 1. if getting `Team "xxx" does not have permission to create "iOS App Store" provisioning profiles.`, click open the app at `<path_to_app>.xcarchive` and manually distribute the app (use enterprise distribution for testing)
 
+### Manually sign an iOS package:
+- download the xarchive file onto signing agent
+- show it in finder, right click to show package content, then check the option.plist file exists
+- double click on the xarchive to open with Xcode
+- make sure it's the right app, and then click on distribute app
+- verify the generate ipa works
+
 ### Debug Android Signing Issue:
 Configuring local environment for debugging
 
