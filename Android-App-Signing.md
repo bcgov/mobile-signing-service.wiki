@@ -3,7 +3,7 @@
 
 ## Setup Google Play for New App Release
 
-Console Admin's responsibility:
+### Console Admin's responsibility:
 - create a new app in Google Play Console
 - gather Google account for team members:
   - at least one of them should be a gov employee
@@ -11,7 +11,7 @@ Console Admin's responsibility:
 - create the access group for the app: Admin/Release
 - assign the users to the corresponding groups
 
-App team's responsibility:
+### App team's responsibility:
 - App release manager should create the upload key, keep the `keystore and key` somewhere safe and share with a backup person
 - Sign the app package with the upload key (for teams using react native, see steps here: https://docs.developer.gov.bc.ca/s/c4mifrtl1fal3c5rdpng/mobile-development)
 - create a new internal release, upload app and verify info correctly filled
