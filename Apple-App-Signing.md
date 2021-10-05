@@ -1,11 +1,16 @@
 ## Onboarding a New iOS App onto Apple
 
-- discuss with Application team on the new app and collect the following info:
+### App team's responsibility:
+- provide the follow information about the application:
   - App name and description
+  - Apple Account emails of product owner and developers (or any team member that needs access to Apple console for this app)
   - Check if only production app is needed, or a QA/testing app profile is required as well
   - App bundle ID, should be in the form of `ca.bc.gov.<app_name>`
   - Any specific need for Apple services, such as push notification, associated domain, etc.
-- Go to Apple Developer Console and login to the admin account
+- we will give application release manager the certificate to sign the app. The cert will usually expire every year, app team should keep them somewhere safe and share with a backup person
+
+### Platform Services Team's responsibility:
+- decide on the organization to create the app under, this depends on if it's a public app or enterprise app (distribution via airWatch MDMS)
 - Create App ID:
   - go to `Certificates, Identifiers & Profiles`
   - add a new Identifiers with type `App IDs`
