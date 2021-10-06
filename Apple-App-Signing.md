@@ -51,7 +51,7 @@ And there you go, should be all set!
 ## Updating distribution certificate
 - go to the cert page for the correct org
 - revoke the cert that you are about to update
-- create CSR:
+- create CSR (there is also instruction from Apple page):
   - open keychain -> Certificate Assistant -> Request a Certificate from a Certificate Authority
   - enter your email, cert name (should be meaningful) and save it to disk
   - a <name_distribution>.cer file will be generate
