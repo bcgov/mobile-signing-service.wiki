@@ -18,7 +18,7 @@
 - Create an app provisioning profile:
   - at the same page, add a new `Profiles`
   - for public app, select `App Store` for production distribution, `Ad Hoc` for enterprise distribution, `development` for QA/testing usage
-  - pick the correct App ID and certificate
+  - pick the correct App ID and certificate (depends on if app team uses MSS or self-sign)
   - OPTIONAL: once generated, download the profile and install on signing agent
   - ***NOTE:*** if the app needs specification for any services used, this should be done by he developer on their Xcode configs and uploaded as part of the app package
 - Create app on App Store:
@@ -47,3 +47,17 @@ And there you go, should be all set!
 - double click on the profile to install it
 - check on the file name of the newly installed profile, it would be the UUID
 - pass the new UUID to the app team so they can update the options.plist
+
+## Updating distribution certificate
+- go to the cert page for the correct org
+- revoke the cert that you are about to update
+- create CSR:
+  - open keychain -> Certificate Assistant -> Request a Certificate from a Certificate Authority
+  - enter your email, cert name (should be meaningful) and save it to disk
+  - a <name_distribution>.cer file will be generate
+- upload the CSR with the correct type, then download the cert
+- install it and find it on keychain
+- to export it:
+  - select both cert and key, right click to export
+  - provide a keychain password (keep this)
+- when app teams see the old cert is expired/invalid, send out the new one
