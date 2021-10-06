@@ -18,7 +18,8 @@
 - Create an app provisioning profile:
   - at the same page, add a new `Profiles`
   - for public app, select `App Store` for production distribution, `Ad Hoc` for enterprise distribution, `development` for QA/testing usage
-  - pick the correct App ID and certificate (depends on if app team uses MSS or self-sign)
+  - pick the correct App ID and certificate
+    - the certificate depends on if app team uses MSS or self-sign, make sure to pick the correct one (see the expiration date!)
   - OPTIONAL: once generated, download the profile and install on signing agent
   - ***NOTE:*** if the app needs specification for any services used, this should be done by he developer on their Xcode configs and uploaded as part of the app package
 - Create app on App Store (this is only for public app not for enterprise MDMS/airWatch apps):
