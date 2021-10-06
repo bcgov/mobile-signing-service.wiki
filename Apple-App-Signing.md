@@ -21,19 +21,20 @@
   - pick the correct App ID and certificate (depends on if app team uses MSS or self-sign)
   - OPTIONAL: once generated, download the profile and install on signing agent
   - ***NOTE:*** if the app needs specification for any services used, this should be done by he developer on their Xcode configs and uploaded as part of the app package
-- Create app on App Store:
+- Create app on App Store (this is only for public app not for enterprise MDMS/airWatch apps):
   - go to `App Store Connect` and create a new app with the correct bundle ID
   - assign the team with corresponding access to the app
-- For new apps to self-sign:
-  - there is a distribute certificate per organization, teams will get the certificate + key to be able to sign the app
-  - if you are working on this, you should have the p12 format cert with the keychain password
-  - send the p12 to app team, and send the keychain password via another way
-  - (we are periodically rotating this cert to keep it fresh)
-- MSS signing access:
-  - have the team login to https://mss.developer.gov.bc.ca/
-  - go to SSO and update the user access by assigning to the user group
+- Signing the app:
+  - For new apps to self-sign:
+    - there is a distribute certificate per organization, teams will get the certificate + key to be able to sign the app
+    - if you are working on this, you should have the p12 format cert with the keychain password
+    - send the p12 to app team, and send the keychain password via another way
+    - (we are periodically rotating this cert to keep it fresh)
+  - MSS signing access:
+    - have the team login to https://mss.developer.gov.bc.ca/
+    - go to SSO and update the user access by assigning to the user group
 - Developer team access:
-  - production owner should be the `app manager`, who can further manage team access later on
+  - production owner should be the `app manager` but *without access to manage certificates*
   - team members should be `developer` so as to make the bcgov team available on xcode when build app 
 And there you go, should be all set!
 
