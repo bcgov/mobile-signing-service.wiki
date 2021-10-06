@@ -29,6 +29,7 @@
     - there is a distribute certificate per organization, teams will get the certificate + key to be able to sign the app
     - if you are working on this, you should have the p12 format cert with the keychain password
     - send the p12 to app team, and send the keychain password via another way
+    - also pay attention to any Apple Worldwide Developer Relations Intermediate Certificate Expiration, better to provide the updated cert to teams as well
     - (we are periodically rotating this cert to keep it fresh)
   - MSS signing access:
     - have the team login to https://mss.developer.gov.bc.ca/
