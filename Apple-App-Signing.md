@@ -38,6 +38,7 @@
   - team members should be `developer` so as to make the bcgov team available on xcode when build app 
 And there you go, should be all set!
 
+# Updating certificate and profiles periodically:
 
 ## Updating iOS provisioning profile
 **Note** that we are working on setting this up automatically leveraging Xcode's feature to grab the new profile when signing apps. But there are some issue at the moment. So for now, there are the steps:
