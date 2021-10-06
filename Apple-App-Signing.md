@@ -57,7 +57,7 @@ And there you go, should be all set!
 - create CSR (there is also instruction from Apple page):
   - open keychain -> Certificate Assistant -> Request a Certificate from a Certificate Authority
   - enter your email, cert name (should be meaningful) and save it to disk
-  - a <name_distribution>.cer file will be generate
+  - a `CertificateSigningRequest.certSigningRequest` file will be generate
 - upload the CSR with the correct type, then download the cert
 - install it and find it on keychain
 - to export it:
