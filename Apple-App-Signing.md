@@ -59,7 +59,7 @@ And there you go, should be all set!
   - open keychain -> Certificate Assistant -> Request a Certificate from a Certificate Authority
   - enter your email, cert name (should be meaningful) and save it to disk
   - a `CertificateSigningRequest.certSigningRequest` file will be generate
-- upload the CSR with the correct type, then download the cert
+- upload the CSR for iOS distribution, then download the cert when it's generated
 - install it and find it on keychain
 - to export it:
   - select both cert and key, right click to export
