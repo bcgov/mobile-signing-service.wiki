@@ -3,13 +3,15 @@
 ### App team's responsibility:
 - provide the follow information about the application:
   - App name and description
-  - Apple Account emails of product owner and developers (or any team member that needs access to Apple console for this app)
+  - Apple Account emails of Product Owner and Developers (or any team member that needs access to Apple console for this app)
   - Check if only production app is needed, or a QA/testing app profile is required as well
   - App bundle ID, should be in the form of `ca.bc.gov.<app_name>`
   - Any specific need for Apple services, such as push notification, associated domain, etc.
-- we will give application release manager the `distribution certificate` and `application provisioning profile` to sign the app
-  - The cert will usually expire every year, app team should keep them somewhere safe and share with a backup person
-  - ***When a team or team member is no longer part of the project, please notify us at Platform Services Team Mailbox CITZ:EX <PlatformServicesTeam@gov.bc.ca> for off-boarding!***
+- we will handover the certificate-key-combo to Product Owner (application release manager) in order to self-sign the app
+  - the combo includes: application provisioning profile, an keychain item (for certificate and key), and password of the keychain
+  - The cert will expire every year, or refresh when needed
+  - App team should keep the certificate-key-combo somewhere safe and share with a backup person if needed
+  - ***When a team or team member is no longer part of the project, please notify us at Platform Services Team Mailbox CITZ:EX <PlatformServicesTeam@gov.bc.ca> for off-boarding!*** The old certificate will be revoked and a new one will be sent to app teams for security purpose.
 
 ### Platform Services Team's responsibility:
 - decide on the organization to create the app under, this depends on if it's a public app or enterprise app (distribution via airWatch MDMS)
