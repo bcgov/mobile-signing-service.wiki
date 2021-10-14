@@ -7,7 +7,9 @@
   - Check if only production app is needed, or a QA/testing app profile is required as well
   - App bundle ID, should be in the form of `ca.bc.gov.<app_name>`
   - Any specific need for Apple services, such as push notification, associated domain, etc.
-- we will give application release manager the certificate to sign the app. The cert will usually expire every year, app team should keep them somewhere safe and share with a backup person
+- we will give application release manager the `distribution certificate` and `application provisioning profile` to sign the app
+  - The cert will usually expire every year, app team should keep them somewhere safe and share with a backup person
+  - ***When a team or team member is no longer part of the project, please notify us at Platform Services Team Mailbox CITZ:EX <PlatformServicesTeam@gov.bc.ca> for off-boarding!***
 
 ### Platform Services Team's responsibility:
 - decide on the organization to create the app under, this depends on if it's a public app or enterprise app (distribution via airWatch MDMS)
@@ -17,27 +19,27 @@
   - fill in the info provided by the team
 - Create an app provisioning profile:
   - at the same page, add a new `Profiles`
-  - for public app, select `App Store` for production distribution, `Ad Hoc` for enterprise distribution, `development` for QA/testing usage
-  - pick the correct App ID and certificate
-    - the certificate depends on if app team uses MSS or self-sign, make sure to pick the correct one (see the expiration date!)
-  - OPTIONAL: once generated, download the profile and install on signing agent
-  - ***NOTE:*** if the app needs specification for any services used, this should be done by he developer on their Xcode configs and uploaded as part of the app package
-- Create app on App Store (this is only for public app not for enterprise MDMS/airWatch apps):
+  - for public app, select `App Store` for production distribution, `development` for QA/testing usage, `In House` for enterprise distribution
+  - pick the correct App Bundle ID and certificate
+    - the certificate depends on if app team uses MSS or self-sign, make sure to pick the correct one (see the creation/expiration date!)
+  - OPTIONAL: once generated, download the profile and install on signing agent if this app will be signed with MSS
+  - ***NOTE:*** if the app needs specification for any services used, this should be done by the developer on their Xcode configs and uploaded as part of the app package
+- Create app on App Store (this is only for public app, NOT for enterprise BCGov MDMS/Intune apps):
   - go to `App Store Connect` and create a new app with the correct bundle ID
   - assign the team with corresponding access to the app
 - Signing the app:
   - For new apps to self-sign:
-    - there is a distribute certificate per organization, teams will get the certificate + key to be able to sign the app
-    - if you are working on this, you should have the p12 format cert with the keychain password
-    - send the p12 to app team, and send the keychain password via another way
+    - there is a distribute certificate per organization, teams will get the `certificate + key` as an Apple Keychain item (in p12 format). Developer/release manager will to be able to sign the app after importing the certificate keychain locally
+    - if you are onboarding the team, you should have the cert with the keychain password
+    - send the cert to app team, and send the keychain password via another way (MFA :))
     - also pay attention to any Apple Worldwide Developer Relations Intermediate Certificate Expiration, better to provide the updated cert to teams as well
     - (we are periodically rotating this cert to keep it fresh)
   - MSS signing access:
     - have the team login to https://mss.developer.gov.bc.ca/
     - go to SSO and update the user access by assigning to the user group
 - Developer team access:
-  - production owner should be the `app manager` but **without access to manage certificates**
-  - team members should be `developer` so as to make the bcgov team available on xcode when build app 
+  - product owner should be an `App Manager` but **without access to manage certificates**
+  - team members should be `Developer` so as to make the BCGov Apple Team available on xcode when building and signing app 
 And there you go, should be all set!
 
 # Updating certificate and profiles periodically:
@@ -45,12 +47,15 @@ And there you go, should be all set!
 ## Updating iOS provisioning profile
 **Note** that we are working on setting this up automatically leveraging Xcode's feature to grab the new profile when signing apps. But there are some issue at the moment. So for now, there are the steps:
 
-- look up for existing ones on Apple account, either update it or delete and generate a new one
-- download the profile and copy over to agent
-- list existing profiles (usually found here `~/Library/MobileDevice/Provisioning\ Profiles`)
-- double click on the profile to install it
-- check on the file name of the newly installed profile, it would be the UUID
-- pass the new UUID to the app team so they can update the options.plist
+- look up for existing ones on Apple console, either update it or delete and generate a new one
+- for MSS:
+  - download the profile and copy over to agent
+  - list existing profiles (usually found here `~/Library/MobileDevice/Provisioning\ Profiles`)
+  - double click on the profile to install it
+  - check on the file name of the newly installed profile, it would be the UUID
+  - pass the new UUID to the app team so they can update the options.plist
+- for self-sign:
+  - download the profile and send to app team
 
 ## Updating distribution certificate
 - go to the cert page for the correct org
@@ -64,4 +69,5 @@ And there you go, should be all set!
 - to export it:
   - select both cert and key, right click to export
   - provide a keychain password (keep this)
-- when app teams see the old cert is expired/invalid, send out the new one
+- then update all provisioning profiles that are bound to this cert
+- when app teams see the old cert is expired/invalid, send out ***the new certificate plus application provisioning profiles***
