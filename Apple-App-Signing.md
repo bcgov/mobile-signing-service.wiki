@@ -7,10 +7,10 @@
   - Check if only production app is needed, or a QA/testing app profile is required as well
   - App bundle ID, should be in the form of `ca.bc.gov.<app_name>`
   - Any specific need for Apple services, such as push notification, associated domain, etc.
-- we will handover the certificate-key-combo to Product Owner (application release manager) in order to self-sign the app
+- we will handover the `signing key combo` to Product Owner (application release manager) in order to self-sign the app
   - the combo includes: application provisioning profile, an keychain item (for certificate and key), and password of the keychain
   - The cert will expire every year, or refresh when needed
-  - App team should keep the certificate-key-combo somewhere safe and share with a backup person if needed
+  - App team should keep the cert and key somewhere safe and share with a backup person if needed
   - ***When a team or team member is no longer part of the project, please notify us at Platform Services Team Mailbox CITZ:EX <PlatformServicesTeam@gov.bc.ca> for off-boarding!*** The old certificate will be revoked and a new one will be sent to app teams for security purpose.
 
 ### Platform Services Team's responsibility:
