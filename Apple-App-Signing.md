@@ -1,21 +1,30 @@
 ## Onboarding a New iOS App onto Apple
 
 ### App team's responsibility:
-- provide the follow information about the application:
+
+#### Here are what we need from Application team
+
+Provide the follow information about the application:
   - App name and description
   - Apple Account emails of Product Owner and Developers (or any team member that needs access to Apple console for this app)
   - Check if only production app is needed, or a QA/testing app profile is required as well
   - App bundle ID, should be in the form of `ca.bc.gov.<app_name>`
   - Any specific need for Apple services, such as push notification, associated domain, etc.
-- we will handover the `signing key combo` to Product Owner (application release manager) in order to self-sign the app
+
+#### What teams will get from us:
+
+We will handover the `signing key combo` to Product Owner (application release manager) in order to self-sign the app
   - the combo includes: application provisioning profile, an keychain item (for certificate and key), and password of the keychain (see following section on how to setup your local xcode for signing!)
   - The cert will expire every year, or refresh when needed
   - It is required for *at least one BCGov employee* to manage this key and share the knowledge
   - App team should keep the cert and key somewhere safe and share with a backup person if needed
   - ***When a team or team member is no longer part of the project, please notify us at Platform Services Team Mailbox CITZ:EX <PlatformServicesTeam@gov.bc.ca> for off-boarding!*** The old certificate will be revoked and a new one will be sent to app teams for security purpose.
 
-#### Steps to setup your xcode for local application signing:
-- make sure you have updated Xcode installed!
+#### For teams - Steps to setup your xcode for local application signing
+
+We assume that you have MacOS machine, that has Xcode and keychain installed:)
+
+- make sure your Xcode is not outdated!
 - import the keychain item using the password given, check in keychain certificates that there should be only one copy of it and it's valid! If not, delete the duplicated ones and re-import 
 - install the provisioning profile by double clicking on it, no message will pop up if it's installed successfully. You can check that by looking into directory at `~/Library/MobileDevice/Provisioning\ Profiles`
 - go to xcode app signing page:
