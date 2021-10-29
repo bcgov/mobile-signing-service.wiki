@@ -8,7 +8,7 @@
   - App bundle ID, should be in the form of `ca.bc.gov.<app_name>`
   - Any specific need for Apple services, such as push notification, associated domain, etc.
 - we will handover the `signing key combo` to Product Owner (application release manager) in order to self-sign the app
-  - the combo includes: application provisioning profile, an keychain item (for certificate and key), and password of the keychain
+  - the combo includes: application provisioning profile, an keychain item (for certificate and key), and password of the keychain (see following session on how to setup your local xcode for signing!)
   - The cert will expire every year, or refresh when needed
   - It is required for *at least one BCGov employee* to manage this key and share the knowledge
   - App team should keep the cert and key somewhere safe and share with a backup person if needed
