@@ -1,15 +1,14 @@
 Hello teams!
 
-If you are working on a BCGov mobile app, you've probably used the [Mobile Signing Service](https://mss.developer.gov.bc.ca/) at some point. The news is we are in the process of retiring this service. Instead, you will receive a signing key combo and self-serve the signing process in the future! Take a look at our [Miro Board](https://miro.com/app/board/o9J_lS6zlUI=/?invite_link_id=120064570090) for illustration of the signing process, please note it should be the `NEW` frames!
+If you are working on a BCGov mobile app, you've probably used the [Mobile Signing Service](https://mss.developer.gov.bc.ca/) at some point.
 
-### New Teams:
-If you are a new team planning to develop and release a BCGov app, please schedule an onboarding meeting with Shelly (shelly.han@gov.bc.ca) from the Platform Services Team.
+**THE NEWS** is that we are in the process of retiring this service. Instead, you will receive a signing key combo and self-serve the signing process in the future!
 
-### Existing Teams:
-If your app is on Google Play or App Store already, please connect with us at [Rocket.Chat](https://chat.developer.gov.bc.ca/channel/devops-mobile-development)!
+Take a look at our [Miro Board](https://miro.com/app/board/o9J_lS6zlUI=/?invite_link_id=120064570090) for illustration of the signing process, please note it should be the `NEW` frames!
 
-### What we need from you:
-We will need to collect some app and team info from you before we can start working with the team: 
+## Actions:
+
+Please get ready on some Application and Team info. Once you have the following ready, please reach out to us **ASAP**:
 
 * App name
 * App bundle ID (if exists already)
@@ -21,8 +20,13 @@ We will need to collect some app and team info from you before we can start work
   * Contact information
   * [Apple account](https://developer.apple.com/account) or [Google account](https://play.google.com/console/about/)
 
-Once you have the above ready, please reach out ASAP!
+
+### If you are a New Teams:
+If you are a new team planning to develop and release a BCGov app, please schedule an onboarding meeting with Shelly (shelly.han@gov.bc.ca) from the Platform Services Team.
+
+### If you are an Existing Teams:
+If your app is on Google Play or App Store already, please connect with us at [Rocket.Chat](https://chat.developer.gov.bc.ca/channel/devops-mobile-development)!
 
 
-
-Should you have any questions, feel free to reach out at Shelly.han@gov.bc.ca. Thank you!
+## Questions and Concerns?
+Should you have any questions, feel free to reach out at PlatformServicesTeam@gov.bc.ca or Shelly.han@gov.bc.ca. Thank you!
