@@ -20,6 +20,11 @@ Please get ready on some Application and Team info. Once you have the following 
   * Contact information
   * [Apple account](https://developer.apple.com/account) or [Google account](https://play.google.com/console/about/)
 
+> typically we expect a team to have the following roles in addition to the Product Owner:
+> - `Technical lead` that manages the store appearance and description of the app, also this is the person that manages the application signing keys
+> - `Developers` that developer and upload application packages to Apple or Google
+> - `Customer Supports` that reviews user feedbacks (this might be optional, totally depends on the team)
+ 
 
 ### If you are a New Teams:
 If you are a new team planning to develop and release a BCGov app, please schedule an onboarding meeting with Shelly (shelly.han@gov.bc.ca) from the Platform Services Team.
