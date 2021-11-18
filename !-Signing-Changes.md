@@ -26,10 +26,10 @@ Please get ready on some Application and Team info. Once you have the following 
 > - `Customer Supports` that reviews user feedbacks (this might be optional, totally depends on the team)
  
 
-### If you are a New Teams:
+### If you are a New Team:
 If you are a new team planning to develop and release a BCGov app, please schedule an onboarding meeting with Shelly (shelly.han@gov.bc.ca) from the Platform Services Team.
 
-### If you are an Existing Teams:
+### If you are an Existing Team:
 If your app is on Google Play or App Store already, please connect with us at [Rocket.Chat](https://chat.developer.gov.bc.ca/channel/devops-mobile-development)!
 
 
