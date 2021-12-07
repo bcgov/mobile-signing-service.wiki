@@ -27,8 +27,9 @@ We assume that you have MacOS machine, that has Xcode and keychain installed:)
 - make sure your Xcode is not outdated!
 - import the keychain item using the password given, check in keychain certificates that there should be only one copy of it and it's valid! If not, delete the duplicated ones and re-import 
 - install the provisioning profile by double clicking on it, no message will pop up if it's installed successfully. You can check that by looking into directory at `~/Library/MobileDevice/Provisioning\ Profiles`
-- go to xcode app signing page:
+- go to xcode app signing settings `Signing and Capabilities`:
   - Uncheck the box of `Automatically manage signing`
+  - if this is for release only, uncheck 'All' and pick 'Release' instead to skip the need for a development certificate
   - pick the correct provisioning profile for app and use the correct certificate
   - if not found, repeat step 2 and 3 to make sure there is no duplication or missing component!
   - if things are configured correctly, you should see the team name now have the BCGov team ID there (the team name might be unknown but that's fine!) To check for team ID, you can open up the provisioning profile and find it there
