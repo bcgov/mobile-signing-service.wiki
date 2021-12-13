@@ -63,7 +63,7 @@ We assume that you have MacOS machine, that has Xcode and keychain installed:)
     - have the team login to https://mss.developer.gov.bc.ca/
     - go to SSO and update the user access by assigning to the user group
 - Developer team access:
-  - product owner should be an `App Manager` but **without access to manage certificates**
+  - product owner should be an `App Manager` for specific apps, and **without access to manage certificates or reports**
   - team members should be `Developer` so as to make the BCGov Apple Team available on xcode when building and signing app 
 And there you go, should be all set!
 
