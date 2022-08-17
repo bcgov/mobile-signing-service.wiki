@@ -2,7 +2,7 @@ Hello teams!
 
 If you are working on a BCGov mobile app, you've probably used the [Mobile Signing Service](https://mss.developer.gov.bc.ca/) at some point.
 
-**THE NEWS** is that we are in the process of retiring this service. Instead, you will receive a signing key combo and self-serve the signing process in the future!
+**THE NEWS** is that ~we are in the process of retiring this service~ we have retired the service as of August 17th 2022. Instead of using the signing service, you will receive a signing key combo and self-serve the signing process in the future!
 
 Take a look at our [Miro Board](https://miro.com/app/board/o9J_lS6zlUI=/?invite_link_id=120064570090) for illustration of the signing process, please note it should be the `NEW` frames!
 
