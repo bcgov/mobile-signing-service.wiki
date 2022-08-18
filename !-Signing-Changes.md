@@ -27,11 +27,11 @@ Please get ready on some Application and Team info. Once you have the following 
  
 
 ### If you are a New Team:
-If you are a new team planning to develop and release a BCGov app, please schedule an onboarding meeting with Shelly (shelly.han@gov.bc.ca) from the Platform Services Team.
+If you are a new team planning to develop and release a BCGov app, please schedule an onboarding meeting with Karl (karl.hardin@gov.bc.ca) and Shelly (shelly.han@gov.bc.ca) from the Developer Experience Team.
 
 ### If you are an Existing Team:
 If your app is on Google Play or App Store already, please connect with us at [Rocket.Chat](https://chat.developer.gov.bc.ca/channel/devops-mobile-development)!
 
 
 ## Questions and Concerns?
-Should you have any questions, feel free to reach out at PlatformServicesTeam@gov.bc.ca or Shelly.han@gov.bc.ca. Thank you!
+Should you have any questions, feel free to reach out at karl.hardin@gov.bc.ca or Shelly.han@gov.bc.ca. Thank you!
