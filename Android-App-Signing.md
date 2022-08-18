@@ -3,7 +3,7 @@
 
 ## Setup Google Play for New App Release
 
-### Console Admin's responsibility:
+### Developer Experience Team's responsibility:
 - create a new app in Google Play Console
 - gather Google account for team members:
   - at least one of them should be a gov employee
