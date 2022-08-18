@@ -13,10 +13,13 @@ Provide the follow information about the application:
 
 #### What teams will get from us:
 
-We will handover the `signing key combo` to Product Owner (application release manager) in order to self-sign the app
-  - the combo includes: application provisioning profile, an keychain item (for certificate and key), and password of the keychain (see following section on how to setup your local xcode for signing!)
-  - The cert will expire every year, or refresh when needed
-  - It is required for *at least one BCGov employee* to manage this key and share the knowledge
+We will handover the `signing key combo` to Product Owner and Technical Lead (application admin) in order to self-sign the app
+  - the combo includes:
+    - application provisioning profile (the `.mobileprovision` file)
+    - application distribution certificate in keychain format (the `.p2` file)
+    - the password to import the `.p2` keychain item (shared with you individually through direct message, see following section on how to setup your local xcode for signing!)
+  - The cert will expire every year, or renewed when needed
+  - It is required for *at least one BCGov employee* in the application team to manage this key and share the signing knowledge
   - App team should keep the cert and key somewhere safe and share with a backup person if needed
   - ***When a team or team member is no longer part of the project, please notify us at karl.hardin@gov.bc.ca or on Rocketchat for off-boarding!*** The old certificate will be revoked and a new one will be sent to app teams for security purpose.
 
@@ -59,13 +62,13 @@ We assume that you have MacOS machine, that has Xcode and keychain installed:)
     - also pay attention to any Apple Worldwide Developer Relations Intermediate Certificate Expiration, better to provide the updated cert to teams as well
     - (we are periodically rotating this cert to keep it fresh)
   - Package and distribute the signing key combo:
-    - put the certificate keychain item (.p12) and mobile provisioning profile and instruction for usage into a folder
-    - zip it up
-    - send the zip to the app team product owner and technical lead
-    - ask them to reach out to you through MSTeams or RocketChat direct message to send them the password to import the certificate keychain item
+    - put the certificate keychain item (.p12) and mobile provisioning profile
+    - zip it up then send the zip to the app team product owner and technical lead
+    - include a link to this document as a How-To guide
+    - ask them to reach out to through MSTeams or RocketChat direct message to get the password needed to import the certificate keychain item
 - Developer team access:
-  - product owner should be an `App Manager + Sales + Customer Support` for specific apps, and **without access to manage certificates or reports**
-  - team members should be `Developer` so as to make the BCGov Apple Team available on xcode when building and signing app 
+  - product owner should be an `App Manager + Sales + Customer Support` for specific apps, and **WITHOUT access to manage certificates or reports**
+  - team members should be `Developer` so as to make the BCGov Apple Team available on xCode when building and signing app 
 And there you go, should be all set!
 
 # Updating certificate and profiles periodically:
