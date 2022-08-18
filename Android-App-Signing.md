@@ -8,9 +8,10 @@
 - gather Google account for team members:
   - at least one of them should be a gov employee
   - contractor membership set to expire at March 31 next year
-- create the access group for the app:
-  - Admin: with full access to manage this app
-  - Release: with access to manage releases and signing configuration
+- create the access group for the app before inviting the users in:
+  - `Admin`: with full access to manage this app
+  - `Release`: with access to Release and Store Presents
+  - `Report`: with access to Financial data and User feedback
 - assign the users to the corresponding groups
 
 ### App team's responsibility:
