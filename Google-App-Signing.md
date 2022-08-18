@@ -1,6 +1,3 @@
-## New App
-> please note that starting from August 2021, all new apps should be in `.aab` format instead of `.apk`. Considering that Google is providing a solid signing service for releases, there is no need for us to manage keys and to keep the signing and upload key identical. So we decided to hand over the upload key to app teams to manage. Should there be any team changes or compromised secret, app team should rotate the upload key asap!
-
 ## Setup Google Play for New App Release
 
 ### Developer Experience Team's responsibility:
@@ -20,3 +17,7 @@
 - make sure to use Google Signing Service for release key! (release key is unique and permanent for your application, so use Google's service instead of keeping it locally)
 - create a new internal release, upload app and verify info correctly filled
 - once this is done, signing information (both upload and signing key) will be available on the `App Integrity` page
+
+
+> Note: please note that starting from August 2021, all new apps should be in `.aab` format instead of `.apk`.
+
