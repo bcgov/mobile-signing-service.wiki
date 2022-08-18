@@ -18,7 +18,7 @@ We will handover the `signing key combo` to Product Owner (application release m
   - The cert will expire every year, or refresh when needed
   - It is required for *at least one BCGov employee* to manage this key and share the knowledge
   - App team should keep the cert and key somewhere safe and share with a backup person if needed
-  - ***When a team or team member is no longer part of the project, please notify us at Platform Services Team Mailbox CITZ:EX <PlatformServicesTeam@gov.bc.ca> for off-boarding!*** The old certificate will be revoked and a new one will be sent to app teams for security purpose.
+  - ***When a team or team member is no longer part of the project, please notify us at karl.hardin@gov.bc.ca or on Rocketchat for off-boarding!*** The old certificate will be revoked and a new one will be sent to app teams for security purpose.
 
 #### For teams - Steps to setup your xcode for local application signing
 
