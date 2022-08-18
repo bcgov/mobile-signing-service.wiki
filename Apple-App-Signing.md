@@ -36,7 +36,7 @@ We assume that you have MacOS machine, that has Xcode and keychain installed:)
   - now you are all set to start signing the app for distribution release!
 
 
-### Platform Services Team's responsibility:
+### Developer Experience Team's responsibility:
 - decide on the organization to create the app under, this depends on if it's a public app or enterprise app (distribution via airWatch MDMS)
 - Create App ID:
   - go to `Certificates, Identifiers & Profiles`
@@ -45,9 +45,8 @@ We assume that you have MacOS machine, that has Xcode and keychain installed:)
 - Create an app provisioning profile:
   - at the same page, add a new `Profiles`
   - for public app, select `App Store` for production distribution, `development` for QA/testing usage, `In House` for enterprise distribution
-  - pick the correct App Bundle ID and certificate
-    - the certificate depends on if app team uses MSS or self-sign, make sure to pick the correct one (see the creation/expiration date!)
-  - OPTIONAL: once generated, download the profile and install on signing agent if this app will be signed with MSS
+  - pick the correct App Bundle ID and certificate (this should be of type `iOS Distribution` and make sure it's the correct one by the expiration date)
+  - once generated, download the profile and zip up with certificate to send to app team
   - ***NOTE:*** if the app needs specification for any services used, this should be done by the developer on their Xcode configs and uploaded as part of the app package
 - Create app on App Store (this is only for public app, NOT for enterprise BCGov MDMS/Intune apps):
   - go to `App Store Connect` and create a new app with the correct bundle ID
