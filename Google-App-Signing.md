@@ -17,9 +17,6 @@
 ### App team's responsibility:
 - App release manager should create the upload key, keep the `keystore and key` somewhere safe and share with a backup person
 - Sign the app package with the upload key (for teams using react native, see steps here: https://docs.developer.gov.bc.ca/s/c4mifrtl1fal3c5rdpng/mobile-development)
+- make sure to use Google Signing Service for release key! (release key is unique and permanent for your application, so use Google's service instead of keeping it locally)
 - create a new internal release, upload app and verify info correctly filled
 - once this is done, signing information (both upload and signing key) will be available on the `App Integrity` page
-
-
-## Existing App
-> we will start the process of migrating existing app teams from .apk to .aab, and encourage teams to leverage Google Signing Service. For now, most teams are still with MSS at https://mss.developer.gov.bc.ca/. Follow the instruction to continue signing your `.apk` package.
