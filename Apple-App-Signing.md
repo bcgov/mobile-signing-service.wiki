@@ -51,13 +51,18 @@ We assume that you have MacOS machine, that has Xcode and keychain installed:)
 - Create app on App Store (this is only for public app, NOT for enterprise BCGov MDMS/Intune apps):
   - go to `App Store Connect` and create a new app with the correct bundle ID
   - assign the team with corresponding access to the app
-- Signing the app:
-  - For new apps to self-sign:
+- Generate the signing key combo for app:
+  - Create signing key combo:
     - there is a distribute certificate per organization, teams will get the `certificate + key` as an Apple Keychain item (in p12 format). Developer/release manager will to be able to sign the app after importing the certificate keychain locally
     - if you are onboarding the team, you should have the cert with the keychain password
     - send the cert to app team, and send the keychain password via another way (MFA :))
     - also pay attention to any Apple Worldwide Developer Relations Intermediate Certificate Expiration, better to provide the updated cert to teams as well
     - (we are periodically rotating this cert to keep it fresh)
+  - Package and distribute the signing key combo:
+    - put the certificate keychain item (.p12) and mobile provisioning profile and instruction for usage into a folder
+    - zip it up
+    - send the zip to the app team product owner and technical lead
+    - ask them to reach out to you through MSTeams or RocketChat direct message to send them the password to import the certificate keychain item
 - Developer team access:
   - product owner should be an `App Manager + Sales + Customer Support` for specific apps, and **without access to manage certificates or reports**
   - team members should be `Developer` so as to make the BCGov Apple Team available on xcode when building and signing app 
