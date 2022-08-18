@@ -58,9 +58,6 @@ We assume that you have MacOS machine, that has Xcode and keychain installed:)
     - send the cert to app team, and send the keychain password via another way (MFA :))
     - also pay attention to any Apple Worldwide Developer Relations Intermediate Certificate Expiration, better to provide the updated cert to teams as well
     - (we are periodically rotating this cert to keep it fresh)
-  - MSS signing access:
-    - have the team login to https://mss.developer.gov.bc.ca/
-    - go to SSO and update the user access by assigning to the user group
 - Developer team access:
   - product owner should be an `App Manager + Sales + Customer Support` for specific apps, and **without access to manage certificates or reports**
   - team members should be `Developer` so as to make the BCGov Apple Team available on xcode when building and signing app 
