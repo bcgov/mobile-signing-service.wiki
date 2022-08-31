@@ -37,7 +37,7 @@ Now that we got the upload key generated we need to modify the gradle files to h
 
 > MAKE SURE NOT TO COMMIT THE .ENV FILE
 
-On the file build.gradle add a release config under signing config:
+On the file build.gradle add a **release** config under signing config:
 
 ```javascript
 signingConfigs {
