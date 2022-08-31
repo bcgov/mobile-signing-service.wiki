@@ -22,7 +22,7 @@ You will need to remember the name to the key alias. 
 
 Output will look similar to:
 
-![](https://github.com/bcgov/mobile-signing-service/blob/master/wiki-page-assets/react-native-3.1.png)
+![](https://github.com/bcgov/mobile-signing-service/blob/master/wiki-page-assets/react-native-2.1.png)
 
 Alternatively, you can [generate an upload from Android Studio](https://developer.android.com/studio/publish/app-signing#generate-key).
 
