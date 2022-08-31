@@ -2,10 +2,12 @@
 In order to be able to manage app upload key, you need to be setup for Google to manage the app signing key. 
 
 To check, from the Google Play Console navigate to Setup -> App Integrity
-xx
+
+![](https://github.com/bcgov/mobile-signing-service/blob/master/wiki-page-assets/react-native-1.1.png)
 
 You should then see something like this under Play App Signing.
-xx
+
+![](https://github.com/bcgov/mobile-signing-service/blob/master/wiki-page-assets/react-native-1.2.png)
 
 ## Generate Upload Key
 
@@ -19,7 +21,8 @@ Command above will generate a key that is valid for 10000 days, adjust as needed
 You will need to remember the name to the key alias. 
 
 Output will look similar to:
-xx
+
+![](https://github.com/bcgov/mobile-signing-service/blob/master/wiki-page-assets/react-native-3.1.png)
 
 Alternatively, you can [generate an upload from Android Studio](https://developer.android.com/studio/publish/app-signing#generate-key).
 
@@ -77,14 +80,17 @@ Now that we got Gradle setup, we can run from the Android folder:
 `./gradlew bundleRelease assembleRelease`
 
 If everything goes well, you will see something like:
-xx
+
+![](https://github.com/bcgov/mobile-signing-service/blob/master/wiki-page-assets/react-native-4.1.png)
 
 You will then find a .aab build under app/build/outputs/bundle/release
 
 Navigate to the Google Play Console, and select the app for which you just build a release. Then select Internal Testing -> Edit Release -> Drag and drop the .aab bundle.
-xx
+
+![](https://github.com/bcgov/mobile-signing-service/blob/master/wiki-page-assets/react-native-4.2.png)
 
 Google will then give you more info on your app and will present any warning or errors you need to address. Once all that is done, and you start internal testing you will be able to see them under Releases. 
-xx
+
+![](https://github.com/bcgov/mobile-signing-service/blob/master/wiki-page-assets/react-native-4.3.png)
 
 For any future releases, you will just need to update the build number, rebuild using Gradle, and upload to Google.
