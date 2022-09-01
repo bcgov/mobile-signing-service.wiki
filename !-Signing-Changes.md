@@ -19,6 +19,11 @@ Please get ready on some Application and Team info. Once you have the following 
   * Full name
   * Contact information
   * [Apple account](https://developer.apple.com/account) or [Google account](https://play.google.com/console/about/)
+* For enterprise apps, please also provide Application Deployment Details:
+  * Estimated Distribution Volume: 1-1000, 1000-5000, 5000-10000, and so on
+  * Distribution Method: Secure Website vs. Secure Website
+  * App Security Mechanisms: Secure Authentication vs. VPN / Intranet Network Requirements
+  * App Audience: Employees and/or Contract Employees
 
 > typically we expect a team to have the following roles in addition to the Product Owner:
 > - `Technical lead / DevOps` that manages the store appearance and description of the app with PO, also this is the person that manages the **application signing keys**
