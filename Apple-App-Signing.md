@@ -36,6 +36,7 @@ We assume that you have MacOS machine, that has Xcode and keychain installed:)
   - pick the correct provisioning profile for app and use the correct certificate
   - if not found, repeat step 2 and 3 to make sure there is no duplication or missing component!
   - if things are configured correctly, you should see the team name now have the BCGov team ID there (the team name might be unknown but that's fine!) To check for team ID, you can open up the provisioning profile and find it there
+  - if the team still doesn't show up, try to update CODE_SIGN_IDENTITY and PROVISIONING_PROFILE_SPECIFIER in `project.pbxproj` to the values that the new cert have (note that this information changes with a new cert)
   - now you are all set to start signing the app for distribution release!
 
 
