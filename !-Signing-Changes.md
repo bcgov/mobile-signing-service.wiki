@@ -21,7 +21,7 @@ Please get ready on some Application and Team info. Once you have the following 
   * [Apple account](https://developer.apple.com/account) or [Google account](https://play.google.com/console/about/)
 * For enterprise apps, please also provide Application Deployment Details:
   * Estimated Distribution Volume: 1-1000, 1000-5000, 5000-10000, and so on
-  * Distribution Method: Secure Website vs. Secure Website
+  * Distribution Method: Secure Website vs. MDM Deployment
   * App Security Mechanisms: Secure Authentication vs. VPN / Intranet Network Requirements
   * App Audience: Employees and/or Contract Employees
 
@@ -32,11 +32,11 @@ Please get ready on some Application and Team info. Once you have the following 
  
 
 ### If you are a New Team:
-If you are a new team planning to develop and release a BCGov app, please schedule an onboarding meeting with Karl (karl.hardin@gov.bc.ca) and Shelly (shelly.han@gov.bc.ca) from the Developer Experience Team.
+If you are a new team planning to develop and release a BCGov app, please schedule an onboarding meeting with Karl (karl.hardin@gov.bc.ca) and Monica (monica.granbois@gov.bc.ca) from the Developer Experience Team.
 
 ### If you are an Existing Team:
 If your app is on Google Play or App Store already, please connect with us at [Rocket.Chat](https://chat.developer.gov.bc.ca/channel/devops-mobile-development)!
 
 
 ## Questions and Concerns?
-Should you have any questions, feel free to reach out at karl.hardin@gov.bc.ca or Shelly.han@gov.bc.ca. Thank you!
+Should you have any questions, feel free to reach out at karl.hardin@gov.bc.ca or monica.granbois@gov.bc.ca. Thank you!
