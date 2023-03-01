@@ -19,6 +19,12 @@ Please get ready on some Application and Team info. Once you have the following 
   * Full name
   * Contact information
   * [Apple account](https://developer.apple.com/account) or [Google account](https://play.google.com/console/about/)
+* Who will use this app (general public, internal government employees, contractors,...)?
+  * The answer to this will dictate the distribution type and certificate type for the iOS app.
+  * For information on the various distribution methods, please see [Apple's distribution documentation](https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/set-distribution-methods) and the video [App Distribution – From Ad-hoc to Enterprise](https://developer.apple.com/videos/play/wwdc2019/304/)
+* Who will own the code, the vendor, or the ministry?
+  * If the ministry will own the code, where will the code be stored?
+* Please consider having an automated build/test/deploy (CI/CD) framework implemented as part of the project. This makes future releases easier and helps secure the Apple certificates.
 * For enterprise apps, please also provide Application Deployment Details:
   * Estimated Distribution Volume: 1-1000, 1000-5000, 5000-10000, and so on
   * Distribution Method: Secure Website vs. MDM Deployment
