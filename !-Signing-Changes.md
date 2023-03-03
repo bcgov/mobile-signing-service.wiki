@@ -68,4 +68,4 @@ If your app is on Google Play or App Store already, please connect with us at [R
 
 
 ## Questions and Concerns?
-Should you have any questions, feel free to reach out at karl.hardin@gov.bc.ca or monica.granbois@gov.bc.ca. Thank you!
+Should you have any questions, feel free to reach out to the Developer Experience Team at [Developer.Experience@gov.bc.ca](mailto:Developer.Experience@gov.bc.ca). Thank you!
