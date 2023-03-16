@@ -36,6 +36,7 @@ In preparation for the meeting, please have the following information ready:
 
 
 ### Required Information
+This information will be needed after the onboarding meeting to setup the app.
 
 #### Info For App Stores
 
