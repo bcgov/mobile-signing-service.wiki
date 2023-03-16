@@ -44,11 +44,13 @@ This information will be needed after the onboarding meeting to setup the app.
 * App bundle ID - should be in the form `gov.bc.ca.appname`
 * Any specific Apple services (push notifications, maps etc)
 * App product owner name and email address
-  * A **product owner** will manage (or delegate) the application console access and releases, community with us about any important application changes, onboard and offboard team members
-  * We require at leas one BCGov employee to be an application product owner
-* Technical lead / DevOps that manages the store appearance and description of the app with PO, also this is the person that manages the **application signing keys**
-* App Developer(s) name(s) and email address(es) - the developer(s) of the app
-* Customer Support(s) name(s) and email address(es) - reviews user feedbacks (this might be optional, totally depends on the team)
+  * They will manage (or delegate) the application console access and releases, communicate with us about any important application changes, onboard and offboard team members
+  * We require at least one BCGov employee to be an application product owner
+* Technical lead / DevOps name and email address
+  * They manage the store appearance and description of the app with PO
+  * They also manage the **application signing keys**
+* App Developers names and email addresses - the developers of the app
+* Customer Supports names and email addresses - reviews user feedbacks (optional)
 
 #### Info For GitHub
 
@@ -68,7 +70,7 @@ Please see the following pages:
 
 ## How to find support
 
-* [Rocket.Chat in the #devops-mobile-development](https://chat.developer.gov.bc.ca/channel/devops-mobile-development) channel
+* [#devops-mobile-development channel](https://chat.developer.gov.bc.ca/channel/devops-mobile-development) in RocketChat
 * [Stack Overflow](https://stackoverflow.developer.gov.bc.ca)
 * Send us an email at [Developer.Experience@gov.bc.ca](mailto:Developer.Experience@gov.bc.ca)
  
