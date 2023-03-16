@@ -42,6 +42,7 @@ This information will be needed after the onboarding meeting to setup the app.
 
 * App name
 * App bundle ID - should be in the form `gov.bc.ca.appname`
+* Any specific Apple services (push notifications, maps etc)
 * App product owner name and email address
   * A **product owner** will manage (or delegate) the application console access and releases, community with us about any important application changes, onboard and offboard team members
   * We require at leas one BCGov employee to be an application product owner
