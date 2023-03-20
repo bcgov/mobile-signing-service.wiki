@@ -32,7 +32,7 @@ In preparation for the meeting, please have the following information ready:
 * Who will own the code, the vendor, or the ministry?
   * If the ministry will own the code, where will the code be stored?
 * Is the app for one platform (ie. just for iOS) or will it be for multiple platforms (ie. both iOS and Android)
-* Does the app require a backend service?
+* Does the app require a new backend service?
   * If yes, have you talked to the [Platform Service Team](https://cloud.gov.bc.ca)?
 * Please consider having an automated build/test/deploy (CI/CD) framework implemented as part of the project. This makes future releases easier and helps secure the Apple certificates.
 
