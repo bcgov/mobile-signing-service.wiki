@@ -1,0 +1,1 @@
+[The content of this page has moved.](https://github.com/bcgov/mobile-signing-service/wiki)
