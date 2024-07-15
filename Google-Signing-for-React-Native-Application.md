@@ -1,3 +1,5 @@
+# ARCHIVED JULY 2024, REFER TO [Mobile Developer Guild](https://developer.gov.bc.ca/docs/default/component/mobile-developer-guide/) instead.
+
 ## Prerequisite
 In order to be able to manage app upload key, you need to be setup for Google to manage the app signing key. 
 
