@@ -1,3 +1,5 @@
+# ARCHIVED JULY 2024, REFER TO [Mobile Developer Guild](https://developer.gov.bc.ca/docs/default/component/mobile-developer-guide/) instead.
+
 Apple's distribution methods are:
 
 * App Store 
