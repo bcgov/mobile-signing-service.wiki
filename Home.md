@@ -1,3 +1,5 @@
+# ARCHIVED JULY 2024, REFER TO [Mobile Developer Guild](https://developer.gov.bc.ca/docs/default/component/mobile-developer-guide/) instead.
+
 Hello teams!
 
 Welcome to the mobile app onboarding Wiki. Here you will find information on:
