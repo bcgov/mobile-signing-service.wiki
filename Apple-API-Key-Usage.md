@@ -1,3 +1,6 @@
+
+# ARCHIVED JULY 2024, REFER TO [Mobile Developer Guild](https://developer.gov.bc.ca/docs/default/component/mobile-developer-guide/) instead.
+
 ### Generating API Key:
 The account holder needs to:
 - go to `App Store Connect`
